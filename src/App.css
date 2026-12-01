@@ -252,6 +252,57 @@
   line-height: 1.2;
 }
 
+.animals-section {
+  margin-top: 32px;
+}
+
+.animals-section h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.animals-intro {
+  margin: 0 0 14px;
+  color: #e5e5e5;
+  font-size: 12px;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.animal-card {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 3px;
+  color: #252525;
+  background: #fff;
+}
+
+.animal-card h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.animal-card p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.animal-card .animal-scientific-name {
+  color: #555;
+  font-style: italic;
+}
+
+.animals-message {
+  font-size: 12px;
+}
+
 .visit-section {
   display: grid;
   grid-template-columns: minmax(0, 1.003fr) minmax(0, 1fr);
@@ -432,6 +483,10 @@
 
   .category-card {
     min-height: 42px;
+  }
+
+  .animal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .visit-section {
